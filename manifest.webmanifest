@@ -1,0 +1,15 @@
+{
+    "name": "Game Casual",
+    "short_name": "Game Casual",
+    "start_url": "index.html",
+    "display": "fullscreen",
+    "background_color": "#F38080",
+    "theme_color": "#fff",
+    "description": "Kocheng Oren",
+    "icons": [{
+      "src": "TemplateData/icons/unity-logo-light.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }]
+  }
